@@ -29,6 +29,7 @@ widerlegt; Ergebnisse werden mit Aufbau, Rohdaten und Kontrollversuch abgelegt.
 | [docs/03-forschungsprogramme.md](docs/03-forschungsprogramme.md) | Programme H2I-01 bis H2I-08 und die beiden ersten Versuchsaufbauten |
 | [docs/04-literatur.md](docs/04-literatur.md) | Vorarbeiten, die zu prüfen sind, und offene Fragen zur Neuheit |
 | [docs/05-cloud-modelle.md](docs/05-cloud-modelle.md) | Gemeinsam genutzte Modelle: Zweige Individual, Collective und Recursive |
+| [docs/06-nutzeruebergreifender-einfluss.md](docs/06-nutzeruebergreifender-einfluss.md) | Einfluss eines Nutzers auf die Inferenz anderer bei unveränderten Gewichten; Messgröße CUII |
 
 ## Langfristiges Ziel
 
