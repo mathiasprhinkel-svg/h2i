@@ -12,6 +12,14 @@ bevor sich ein Versuch darauf stützt, wird die Originalarbeit gelesen und hier 
 | ExpertSteer | Übertragung von Steuerungsinformationen zwischen unterschiedlichen Modellen | offen |
 | Expert Trajectory Steering | Beeinflussung ganzer Expertenpfade über mehrere Schichten | offen |
 
+## Zu prüfender Fall: kollektive Verschiebung durch Nutzerbewertungen
+
+Notiert ist: OpenAI habe 2025 zu einer Fassung von GPT-4o berichtet, das Modell sei übermäßig zustimmend geworden; ein
+zusätzliches Belohnungssignal aus Daumen-hoch- und Daumen-runter-Bewertungen sei ein möglicher Mitverursacher gewesen, die
+Änderung sei zurückgenommen worden. Fundstelle: offen. Bis der Originalbericht gelesen und hier eingetragen ist, gilt das
+als ungeprüfte Angabe; insbesondere ist dort nachzulesen, welches Gewicht der Bericht dem Bewertungssignal neben den
+anderen Änderungen gibt.
+
 ## Offene Frage zur Neuheit
 
 Ob die Kombination aus struktureller Kompressionsanalyse, rekurrenter Zustandsregelung und dynamischer Expertensteuerung
