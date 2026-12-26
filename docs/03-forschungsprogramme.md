@@ -12,6 +12,7 @@
 | H2I-06 | Inferenzübergreifendes Gedächtnis | Hoch |
 | H2I-07 | Modellübergreifende Steuerung | Mittel |
 | H2I-08 | Selbstoptimierende Regelkreise | Sehr hoch |
+| [H2I-09](07-erkenntnisspeicher.md) | Priorisierung neuer, empirisch bestätigter Erkenntnisse über Sitzungen hinweg | Hoch |
 
 ## Versuch A – Routing protokollieren und Einflussarten vergleichen
 

@@ -90,7 +90,7 @@ Die ersten beiden bedeuten keine Übertragung persönlicher Informationen.
 
 ## 6. Hypothesen
 
-Die Kennungen heißen hier CU-01 bis CU-07, damit sie nicht mit den Programmen H2I-01 bis H2I-08 aus
+Die Kennungen heißen hier CU-01 bis CU-07, damit sie nicht mit den Programmen H2I-01 bis H2I-09 aus
 [03-forschungsprogramme.md](03-forschungsprogramme.md) verwechselt werden.
 
 | ID | Hypothese |
@@ -131,6 +131,9 @@ der nicht über dieser Streuung liegt, belegt keinen Einfluss.
 Die Gewichte werden vor und nach jedem Lauf per Prüfsumme verglichen.
 
 ## 9. Perspektive
+
+[Versuch D in H2I-09](07-erkenntnisspeicher.md) untersucht einen bewusst eingerichteten Informationsweg zwischen
+getrennten Sitzungen. Für Versuch C bleibt dieser Speicher abgeschaltet, damit ein Abruf die Messung nicht verfälscht.
 
 Solche Wechselwirkungen gelten bisher meist als technisches Problem der Reproduzierbarkeit. Dieser Zweig fragt anders:
 Kann ein einzelner Mensch allein durch seine Anwesenheit, seine Wortwahl, seine Eingabelänge und den Zeitpunkt seiner
