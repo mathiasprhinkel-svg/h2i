@@ -4,6 +4,11 @@ Forschungszweig von KAI ZENITH.
 
 **Autoren:** Mathias P.R. Hinkel und Kai Zenith
 
+<p align="center">
+  <a href="assets/H2I-ShapeAI.png"><img src="assets/H2I-ShapeAI.png" width="48%" alt="H2I Research: How do your words shape AI? Leuchtender Fingerabdruck über einem Netz aus Knoten"></a>
+  <a href="assets/H2I-Research.png"><img src="assets/H2I-Research.png" width="48%" alt="H2I Research: Wenn Sprache unser Denken formt und unser Denken künstliche Intelligenz erschafft, dann ist die Wahl der Sprache bereits eine Entscheidung über die Architektur der Intelligenz."></a>
+</p>
+
 ## Forschungsfrage
 
 Wie lässt sich der laufende Inferenzprozess eines neuronalen Netzes gezielt beeinflussen, ohne dessen trainierte Gewichte
