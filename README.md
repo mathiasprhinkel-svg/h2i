@@ -21,9 +21,15 @@ Intelligenz, ohne diese Veränderung bewusst zu beabsichtigen?
 
 ## Stand
 
-Dieses Repository enthält bisher das Forschungsprogramm: Fragen, Hypothesen, Messgrößen und Versuchsaufbauten.
-Es enthält **keine Messergebnisse**. Jede Aussage in den Dokumenten ist eine Hypothese, bis ein Versuch sie belegt oder
-widerlegt; Ergebnisse werden mit Aufbau, Rohdaten und Kontrollversuch abgelegt.
+**[Erste lokale Messreihen vom 26. Dezember 2026](docs/08-pilotreihen.md)** untersuchen Nutzerprofile,
+gemeinsame Berechnung und Wissensabruf. Bei H2I-09 ergaben Wortvergleich und Priorisierung jeweils
+**54 richtige Antworten von 192** (96 Aufgaben mit zwei berechtigten Testkonten). Ohne Quelle waren es 52.
+Mit Priorisierung hatten 38 richtige Antworten eine passende Quelle, beim Wortvergleich 32.
+Der Zusatznutzen ist statistisch nicht belegt. Bei seltenen Fragen sank die Zahl von vier auf null.
+Eine feste Synonymliste lieferte 52 passende Belege zu richtigen Antworten. Die Messungen betreffen
+ein kleines lokales Testmodell. Der zweite Prozessstart prüfte die Wiederholbarkeit derselben Stichprobe.
+
+[Versuchsplan](versuche/README.md) · [Rohdaten](daten/) · [Prüfprogramm](versuche/check.py)
 
 ## Inhalt
 

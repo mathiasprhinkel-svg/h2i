@@ -1,6 +1,6 @@
 # H2I-09 – Novelty-Driven Knowledge Prioritization
 
-**Forschungsziel für KAI ZENITH · Versuch D · offen**
+**Forschungsziel für KAI ZENITH · Versuch D · [Erster Pilot, Zusatznutzen offen](08-pilotreihen.md)**
 
 Kann Kai einer neuen, empirisch bestätigten Erkenntnis bei späteren Anfragen dauerhaft Vorrang geben,
 wenn sie die Unsicherheit über eine Frage deutlich senkt und die Modellgewichte unverändert bleiben?

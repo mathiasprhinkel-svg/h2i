@@ -69,7 +69,10 @@ class Engine:
         for i in (reversed(range(len(seqs))) if reverse else range(len(seqs))):
             self.batch.add_sequence(seqs[i], i, False)
         self.ctx.decode(self.batch)
-        raw = self.ctx.get_logits_ith(int(reverse))
+        # get_logits_ith erwartet die Tokenposition im gesamten Batch.
+        index = (sum(map(len, seqs)) if reverse else len(seqs[0])) - 1
+        raw = self.ctx.get_logits_ith(index)
+        check(bool(raw), "Fehlende Logits")
         logits = self.np.ctypeslib.as_array(raw, shape=(self.model.n_vocab(),)).astype("float64")
         check(self.np.isfinite(logits).all(), "Ungueltige Logits")
         weights = self.np.exp(logits - logits.max())
@@ -244,7 +247,7 @@ def retrieval(engine, run, store):
 def main():
     path, folder, run, threads = sys.argv[1:]
     folder = Path(folder)
-    folder.mkdir(exist_ok=False)
+    folder.mkdir(parents=True, exist_ok=False)
     check(run in ("0","1","2"), "Laufnummer")
     check(digest(Path(path)) == DIGEST, "GGUF vor Lauf")
     engine = Engine(path, int(threads))
